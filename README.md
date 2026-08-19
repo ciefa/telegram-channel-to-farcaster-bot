@@ -1,3 +1,5 @@
+
+
 # Telegram Channel To Farcaster Bot
 
 This project monitors a specified Telegram channel and posts messages from that channel to the Farcaster social network.
@@ -52,15 +54,16 @@ The image url is then added to the embed part of the payload.
 - python-dotenv
 - python-telegram-bot
 - requests
+- Flask
 
 ## Setup
   
 1. **Clone the repository**:
 
 ```
-   git clone https://github.com/ciefa/telegram-channel-to-farcaster-bot.git
+   git clone https://github.com/ciefa/telegram-channel-to-farcaster-bot.git
 
-   cd telegram-channel-to-farcaster-bot
+   cd telegram-channel-to-farcaster-bot
 ```
 
 2. **Create a virtual environment and activate it (optional but recommended):**
@@ -68,10 +71,10 @@ The image url is then added to the embed part of the payload.
 ```
     python -m venv venv
 
-    source venv/bin/activate   # On Windows: venv\Scripts\activate
+    source venv/bin/activate   # On Windows: venv\Scripts\activate
 ```
 
-3.  **Install the required dependencies:**
+3.  **Install the required dependencies:**
 
 ```
     pip install -r requirements.txt
@@ -80,15 +83,15 @@ The image url is then added to the embed part of the payload.
 4. **Create a .env file:**
 
 ```
-    cp .env.template .env
+    cp .env.template .env
 
-    Fill in the .env file with your own credentials.
+    Fill in the .env file with your own credentials.
 ```
 
 5. **Run the bot:**
 
 ```
-    python bot.py
+    python bot.py
     python server.py
 ```
 
